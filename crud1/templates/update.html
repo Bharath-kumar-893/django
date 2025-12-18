@@ -1,0 +1,46 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>CRUD 1 UPDATE</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+    </head>
+    <body>
+        <div class="container-fluid">
+            <div class="col-md-offset-4 col-md-3">
+                <h3 class="page-header text-primary text-center">REGISTRATION</h3>
+                <form action="/update/{{datas.id}}" method="POST" >
+                    {% csrf_token %}
+                    <div class="form-group">
+                        <label>NAME</label>
+                        <input type="text" class="form-control" id="name" value={{datas.name}} name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>AGE</label>
+                        <input type="text" class="form-control" id="age" value={{datas.age}} name="age" required>
+                    </div>
+                    <div class="form-group">
+                        <label>CONTACT</label>
+                        <input type="text" class="form-control" id="contact" value={{datas.contact}} name="contact" required>
+                    </div>
+                    <div class="form-group">
+                        <label>ADDRESS</label>
+                        <input type="text" class="form-control" id="address" value={{datas.address}} name="address" required>
+                    </div>
+                    <div class="form-group">
+                        <label>E-MAIL ID</label>
+                        <input type="email" class="form-control" id="mail"value={{datas.mail}} name="mail" required>
+                    </div>
+                    <div class="form-group text-center">
+                        <input type="submit" value="submit" class="btn btn-primary btn-block">
+                     
+                    </div>
+                </form>
+            
+        </div>
+            
+    </body>
+</html>
